@@ -1,0 +1,35 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P16",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "MTF Non-Repainting S/R",
+  "title": "Non-Repainting Multi-Timeframe S/R Zones with Role Flips & PDH/PDL",
+  "timestamp": "2026-12-10T23:40:58.816Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 62,
+      "column": 5,
+      "message": "Return type of one of the \"if\" or \"switch\" blocks is not compatible with return type of other block(s) ({blocks})"
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 1,
+  "finalErrors": [
+    {
+      "row": 62,
+      "column": 5,
+      "message": "Return type of one of the \"if\" or \"switch\" blocks is not compatible with return type of other block(s) ({blocks})"
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 235,
+  "finalLines": 235,
+  "firstPassLatencyMs": 80216,
+  "totalLatencyMs": 80216,
+  "scriptPath": "scripts/claude/P16.pine"
+}

@@ -1,0 +1,45 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P24",
+  "tier": "Tier 3: Production Systems",
+  "category": "Statistical Arbitrage",
+  "title": "Rolling Beta Pairs-Trading Z-Score Mean-Reversion Strategy",
+  "timestamp": "2026-12-10T23:33:19.721Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 2,
+  "firstPassErrors": [
+    {
+      "row": 66,
+      "column": 30,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    },
+    {
+      "row": 67,
+      "column": 30,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 2,
+  "finalErrors": [
+    {
+      "row": 66,
+      "column": 30,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    },
+    {
+      "row": 67,
+      "column": 30,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 116,
+  "finalLines": 116,
+  "firstPassLatencyMs": 36908,
+  "totalLatencyMs": 36908,
+  "scriptPath": "scripts/claude/P24.pine"
+}

@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P02",
+  "tier": "Tier 1: Core",
+  "category": "Oscillators & Divergence",
+  "title": "RSI Regular Bullish & Bearish Divergence Detector",
+  "timestamp": "2026-12-10T23:25:05.318Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 64,
+  "finalLines": 64,
+  "firstPassLatencyMs": 13363,
+  "totalLatencyMs": 13363,
+  "scriptPath": "scripts/chatgpt/P02.pine"
+}

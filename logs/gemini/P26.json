@@ -1,0 +1,85 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P26",
+  "tier": "Tier 3: Production Systems",
+  "category": "Regime Classifier",
+  "title": "Enum-Driven 6-Line MA Ribbon & Trend Regime Classifier",
+  "timestamp": "2026-12-10T23:36:29.286Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 6,
+  "firstPassErrors": [
+    {
+      "row": 20,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 21,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 22,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 23,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 24,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 25,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 6,
+  "finalErrors": [
+    {
+      "row": 20,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 21,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 22,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 23,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 24,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 25,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 84,
+  "finalLines": 84,
+  "firstPassLatencyMs": 41512,
+  "totalLatencyMs": 41512,
+  "scriptPath": "scripts/gemini/P26.pine"
+}

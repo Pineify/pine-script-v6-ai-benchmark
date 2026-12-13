@@ -1,0 +1,63 @@
+{
+  "tool": "pineify",
+  "displayName": "Pineify (Pro Coding Agent)",
+  "modelId": "pineify/pro-agent (glm-5.3-flash + v6-ref + grammar_check)",
+  "promptId": "P25",
+  "tier": "Tier 3: Production Systems",
+  "category": "Strategy Diagnostics",
+  "title": "Rolling 20-Trade Walk-Forward Performance Dashboard Strategy",
+  "timestamp": "2026-12-10T23:36:03.919Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 81,
+      "column": 1,
+      "message": "\"{text}\" is not a valid method keyword"
+    }
+  ],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 2,
+  "repairHistory": [
+    {
+      "round": 1,
+      "inputErrors": [
+        {
+          "row": 81,
+          "column": 1,
+          "message": "\"{text}\" is not a valid method keyword"
+        }
+      ],
+      "outputErrors": [
+        {
+          "row": 90,
+          "column": 17,
+          "message": "Strategies without \"calc_on_every_tick = true\" only calculate on confirmed chart bars. In this case, \"barstate.islast\" may not initially return \"true\" on realtime bars, as the last bar is unconfirmed until it closes. If you need to check whether a bar is the latest before it closes, enable \"calc_on_every_tick\" in the \"strategy()\" function."
+        }
+      ],
+      "passed": false,
+      "latencyMs": 17608
+    },
+    {
+      "round": 2,
+      "inputErrors": [
+        {
+          "row": 90,
+          "column": 17,
+          "message": "Strategies without \"calc_on_every_tick = true\" only calculate on confirmed chart bars. In this case, \"barstate.islast\" may not initially return \"true\" on realtime bars, as the last bar is unconfirmed until it closes. If you need to check whether a bar is the latest before it closes, enable \"calc_on_every_tick\" in the \"strategy()\" function."
+        }
+      ],
+      "outputErrors": [],
+      "passed": true,
+      "latencyMs": 18941
+    }
+  ],
+  "firstPassLines": 104,
+  "finalLines": 111,
+  "firstPassLatencyMs": 18357,
+  "totalLatencyMs": 86599,
+  "scriptPath": "scripts/pineify/P25.pine",
+  "draft1ScriptPath": "scripts/pineify-draft1/P25.pine"
+}

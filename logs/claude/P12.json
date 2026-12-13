@@ -1,0 +1,23 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P12",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Strict Typing & Screener",
+  "title": "Strict Boolean Multi-Symbol 5-Filter Screener Table",
+  "timestamp": "2026-12-10T23:28:02.953Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 194,
+  "finalLines": 194,
+  "firstPassLatencyMs": 45538,
+  "totalLatencyMs": 45538,
+  "scriptPath": "scripts/claude/P12.pine"
+}

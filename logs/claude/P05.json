@@ -1,0 +1,23 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P05",
+  "tier": "Tier 1: Core",
+  "category": "Volatility",
+  "title": "Bollinger Band / Keltner Channel Squeeze Momentum Indicator",
+  "timestamp": "2026-12-10T23:25:46.407Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 95,
+  "finalLines": 95,
+  "firstPassLatencyMs": 20605,
+  "totalLatencyMs": 20605,
+  "scriptPath": "scripts/claude/P05.pine"
+}

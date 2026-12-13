@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P19",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Pine v6 Enums & Formatting",
+  "title": "Enum-Driven Volatility Envelope with Dynamic Text Formatting",
+  "timestamp": "2026-12-10T23:27:50.524Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 70,
+  "finalLines": 70,
+  "firstPassLatencyMs": 12624,
+  "totalLatencyMs": 12624,
+  "scriptPath": "scripts/chatgpt/P19.pine"
+}

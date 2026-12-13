@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P24",
+  "tier": "Tier 3: Production Systems",
+  "category": "Statistical Arbitrage",
+  "title": "Rolling Beta Pairs-Trading Z-Score Mean-Reversion Strategy",
+  "timestamp": "2026-12-10T23:28:52.421Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 59,
+  "finalLines": 59,
+  "firstPassLatencyMs": 20000,
+  "totalLatencyMs": 20000,
+  "scriptPath": "scripts/chatgpt/P24.pine"
+}

@@ -1,0 +1,35 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P24",
+  "tier": "Tier 3: Production Systems",
+  "category": "Statistical Arbitrage",
+  "title": "Rolling Beta Pairs-Trading Z-Score Mean-Reversion Strategy",
+  "timestamp": "2026-12-10T23:35:50.043Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 21,
+      "column": 10,
+      "message": "Could not find {kind} '{fullName}'"
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 1,
+  "finalErrors": [
+    {
+      "row": 21,
+      "column": 10,
+      "message": "Could not find {kind} '{fullName}'"
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 80,
+  "finalLines": 80,
+  "firstPassLatencyMs": 51942,
+  "totalLatencyMs": 51942,
+  "scriptPath": "scripts/gemini/P24.pine"
+}

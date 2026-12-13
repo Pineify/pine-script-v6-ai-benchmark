@@ -1,0 +1,23 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P17",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Evaluation Consistency",
+  "title": "Toggleable Multi-Filter Strategy with Strict Stateful Function Hoisting",
+  "timestamp": "2026-12-10T23:31:44.582Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 112,
+  "finalLines": 112,
+  "firstPassLatencyMs": 46180,
+  "totalLatencyMs": 46180,
+  "scriptPath": "scripts/gemini/P17.pine"
+}

@@ -1,0 +1,84 @@
+{
+  "tool": "pineify",
+  "displayName": "Pineify (Pro Coding Agent)",
+  "modelId": "pineify/pro-agent (glm-5.3-flash + v6-ref + grammar_check)",
+  "promptId": "P17",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Evaluation Consistency",
+  "title": "Toggleable Multi-Filter Strategy with Strict Stateful Function Hoisting",
+  "timestamp": "2026-12-10T23:31:43.502Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 5,
+  "firstPassErrors": [
+    {
+      "row": 15,
+      "column": 24,
+      "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+    },
+    {
+      "row": 16,
+      "column": 34,
+      "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+    },
+    {
+      "row": 18,
+      "column": 24,
+      "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+    },
+    {
+      "row": 19,
+      "column": 27,
+      "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+    },
+    {
+      "row": 20,
+      "column": 28,
+      "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+    }
+  ],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 1,
+  "repairHistory": [
+    {
+      "round": 1,
+      "inputErrors": [
+        {
+          "row": 15,
+          "column": 24,
+          "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+        },
+        {
+          "row": 16,
+          "column": 34,
+          "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+        },
+        {
+          "row": 18,
+          "column": 24,
+          "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+        },
+        {
+          "row": 19,
+          "column": 27,
+          "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+        },
+        {
+          "row": 20,
+          "column": 28,
+          "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+        }
+      ],
+      "outputErrors": [],
+      "passed": true,
+      "latencyMs": 14101
+    }
+  ],
+  "firstPassLines": 92,
+  "finalLines": 91,
+  "firstPassLatencyMs": 16198,
+  "totalLatencyMs": 39030,
+  "scriptPath": "scripts/pineify/P17.pine",
+  "draft1ScriptPath": "scripts/pineify-draft1/P17.pine"
+}

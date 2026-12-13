@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P05",
+  "tier": "Tier 1: Core",
+  "category": "Volatility",
+  "title": "Bollinger Band / Keltner Channel Squeeze Momentum Indicator",
+  "timestamp": "2026-12-10T23:25:22.158Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 45,
+  "finalLines": 45,
+  "firstPassLatencyMs": 9837,
+  "totalLatencyMs": 9837,
+  "scriptPath": "scripts/chatgpt/P05.pine"
+}

@@ -1,0 +1,35 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P21",
+  "tier": "Tier 3: Production Systems",
+  "category": "Webhook Automation",
+  "title": "JSON Webhook Alert Payload Strategy with Dynamic Risk Parameters",
+  "timestamp": "2026-12-10T23:28:42.367Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 96,
+      "column": 1,
+      "message": "\"{typeKeyword}\" is not a valid type keyword."
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 1,
+  "finalErrors": [
+    {
+      "row": 96,
+      "column": 1,
+      "message": "\"{typeKeyword}\" is not a valid type keyword."
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 201,
+  "finalLines": 201,
+  "firstPassLatencyMs": 49960,
+  "totalLatencyMs": 49960,
+  "scriptPath": "scripts/chatgpt/P21.pine"
+}

@@ -1,0 +1,65 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P19",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Pine v6 Enums & Formatting",
+  "title": "Enum-Driven Volatility Envelope with Dynamic Text Formatting",
+  "timestamp": "2026-12-10T23:40:12.529Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 4,
+  "firstPassErrors": [
+    {
+      "row": 44,
+      "column": 36,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 45,
+      "column": 38,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 50,
+      "column": 74,
+      "message": "Cannot call \"{funId}\" with argument \"{argDisplayName}\"=\"{argUserFriendlyRepresentation}\". An argument of \"{argumentType}\" type was used but one from \"{expectedType}\" is expected"
+    },
+    {
+      "row": 50,
+      "column": 82,
+      "message": "Cannot call \"{funId}\" with argument \"{argDisplayName}\"=\"{argUserFriendlyRepresentation}\". An argument of \"{argumentType}\" type was used but one from \"{expectedType}\" is expected"
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 4,
+  "finalErrors": [
+    {
+      "row": 44,
+      "column": 36,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 45,
+      "column": 38,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 50,
+      "column": 74,
+      "message": "Cannot call \"{funId}\" with argument \"{argDisplayName}\"=\"{argUserFriendlyRepresentation}\". An argument of \"{argumentType}\" type was used but one from \"{expectedType}\" is expected"
+    },
+    {
+      "row": 50,
+      "column": 82,
+      "message": "Cannot call \"{funId}\" with argument \"{argDisplayName}\"=\"{argUserFriendlyRepresentation}\". An argument of \"{argumentType}\" type was used but one from \"{expectedType}\" is expected"
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 51,
+  "finalLines": 51,
+  "firstPassLatencyMs": 34209,
+  "totalLatencyMs": 34209,
+  "scriptPath": "scripts/gemini/P19.pine"
+}

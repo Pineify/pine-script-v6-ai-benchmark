@@ -1,0 +1,23 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P15",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Polylines & Chart Points",
+  "title": "Polyline Quadratic Regression Channel with ATR Bands",
+  "timestamp": "2026-12-10T23:31:30.468Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 90,
+  "finalLines": 90,
+  "firstPassLatencyMs": 61469,
+  "totalLatencyMs": 61469,
+  "scriptPath": "scripts/gemini/P15.pine"
+}

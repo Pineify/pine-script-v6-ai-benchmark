@@ -1,0 +1,35 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P12",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Strict Typing & Screener",
+  "title": "Strict Boolean Multi-Symbol 5-Filter Screener Table",
+  "timestamp": "2026-12-10T23:30:13.065Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 53,
+      "column": 22,
+      "message": "Syntax error at input {value}"
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 1,
+  "finalErrors": [
+    {
+      "row": 53,
+      "column": 22,
+      "message": "Syntax error at input {value}"
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 71,
+  "finalLines": 71,
+  "firstPassLatencyMs": 76049,
+  "totalLatencyMs": 76049,
+  "scriptPath": "scripts/gemini/P12.pine"
+}

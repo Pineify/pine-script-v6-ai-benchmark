@@ -1,0 +1,35 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P30",
+  "tier": "Tier 3: Production Systems",
+  "category": "Cross-Sectional Ranking",
+  "title": "8-Symbol Multi-Horizon Relative Strength Leaderboard",
+  "timestamp": "2026-12-10T23:38:48.262Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 18,
+      "column": 13,
+      "message": "Syntax error at input {value}"
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 1,
+  "finalErrors": [
+    {
+      "row": 18,
+      "column": 13,
+      "message": "Syntax error at input {value}"
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 81,
+  "finalLines": 81,
+  "firstPassLatencyMs": 53246,
+  "totalLatencyMs": 53246,
+  "scriptPath": "scripts/gemini/P30.pine"
+}

@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P28",
+  "tier": "Tier 3: Production Systems",
+  "category": "Pyramiding Systems",
+  "title": "Donchian Turtle Breakout Strategy with 4-Unit Pyramiding",
+  "timestamp": "2026-12-10T23:30:07.891Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 109,
+  "finalLines": 109,
+  "firstPassLatencyMs": 30553,
+  "totalLatencyMs": 30553,
+  "scriptPath": "scripts/chatgpt/P28.pine"
+}

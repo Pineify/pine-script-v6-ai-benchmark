@@ -1,0 +1,35 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P11",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Dynamic Requests",
+  "title": "Pine v6 Dynamic Request Loop Across 4 Timeframes",
+  "timestamp": "2026-12-10T23:26:34.298Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 30,
+      "column": 145,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 1,
+  "finalErrors": [
+    {
+      "row": 30,
+      "column": 145,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 93,
+  "finalLines": 93,
+  "firstPassLatencyMs": 28548,
+  "totalLatencyMs": 28548,
+  "scriptPath": "scripts/chatgpt/P11.pine"
+}

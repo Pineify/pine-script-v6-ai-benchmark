@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P06",
+  "tier": "Tier 1: Core",
+  "category": "Intraday Session",
+  "title": "NY Opening Range Breakout (ORB) Strategy",
+  "timestamp": "2026-12-10T23:25:35.228Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 86,
+  "finalLines": 86,
+  "firstPassLatencyMs": 27653,
+  "totalLatencyMs": 27653,
+  "scriptPath": "scripts/chatgpt/P06.pine"
+}

@@ -1,0 +1,23 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P09",
+  "tier": "Tier 1: Core",
+  "category": "Price Action",
+  "title": "Inside Bar & Fakey False-Breakout Pattern Indicator",
+  "timestamp": "2026-12-10T23:28:25.759Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 81,
+  "finalLines": 81,
+  "firstPassLatencyMs": 86777,
+  "totalLatencyMs": 86777,
+  "scriptPath": "scripts/gemini/P09.pine"
+}

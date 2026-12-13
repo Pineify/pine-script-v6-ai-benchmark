@@ -1,0 +1,35 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P21",
+  "tier": "Tier 3: Production Systems",
+  "category": "Webhook Automation",
+  "title": "JSON Webhook Alert Payload Strategy with Dynamic Risk Parameters",
+  "timestamp": "2026-12-10T23:34:55.886Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 110,
+      "column": 4,
+      "message": "Strategies without \"calc_on_every_tick = true\" only calculate on confirmed chart bars. In this case, \"barstate.islast\" may not initially return \"true\" on realtime bars, as the last bar is unconfirmed until it closes. If you need to check whether a bar is the latest before it closes, enable \"calc_on_every_tick\" in the \"strategy()\" function."
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 1,
+  "finalErrors": [
+    {
+      "row": 110,
+      "column": 4,
+      "message": "Strategies without \"calc_on_every_tick = true\" only calculate on confirmed chart bars. In this case, \"barstate.islast\" may not initially return \"true\" on realtime bars, as the last bar is unconfirmed until it closes. If you need to check whether a bar is the latest before it closes, enable \"calc_on_every_tick\" in the \"strategy()\" function."
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 130,
+  "finalLines": 130,
+  "firstPassLatencyMs": 52561,
+  "totalLatencyMs": 52561,
+  "scriptPath": "scripts/gemini/P21.pine"
+}

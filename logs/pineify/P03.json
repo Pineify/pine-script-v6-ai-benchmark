@@ -1,0 +1,74 @@
+{
+  "tool": "pineify",
+  "displayName": "Pineify (Pro Coding Agent)",
+  "modelId": "pineify/pro-agent (glm-5.3-flash + v6-ref + grammar_check)",
+  "promptId": "P03",
+  "tier": "Tier 1: Core",
+  "category": "Volume & VWAP",
+  "title": "Anchored VWAP with ±1 and ±2 Standard Deviation Bands",
+  "timestamp": "2026-12-10T23:25:43.882Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 4,
+  "firstPassErrors": [
+    {
+      "row": 66,
+      "column": 6,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 66,
+      "column": 15,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 67,
+      "column": 6,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 67,
+      "column": 15,
+      "message": "Undeclared identifier \"{identifier}\""
+    }
+  ],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 1,
+  "repairHistory": [
+    {
+      "round": 1,
+      "inputErrors": [
+        {
+          "row": 66,
+          "column": 6,
+          "message": "Undeclared identifier \"{identifier}\""
+        },
+        {
+          "row": 66,
+          "column": 15,
+          "message": "Undeclared identifier \"{identifier}\""
+        },
+        {
+          "row": 67,
+          "column": 6,
+          "message": "Undeclared identifier \"{identifier}\""
+        },
+        {
+          "row": 67,
+          "column": 15,
+          "message": "Undeclared identifier \"{identifier}\""
+        }
+      ],
+      "outputErrors": [],
+      "passed": true,
+      "latencyMs": 10053
+    }
+  ],
+  "firstPassLines": 67,
+  "finalLines": 67,
+  "firstPassLatencyMs": 17059,
+  "totalLatencyMs": 32595,
+  "scriptPath": "scripts/pineify/P03.pine",
+  "draft1ScriptPath": "scripts/pineify-draft1/P03.pine"
+}

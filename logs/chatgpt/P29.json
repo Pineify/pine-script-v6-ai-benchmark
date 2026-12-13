@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P29",
+  "tier": "Tier 3: Production Systems",
+  "category": "Pattern Library & Log",
+  "title": "Multi-Pattern Candlestick Detector with HTF Trend & Last-5 Signal Log",
+  "timestamp": "2026-12-10T23:30:09.123Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 150,
+  "finalLines": 150,
+  "firstPassLatencyMs": 39370,
+  "totalLatencyMs": 39370,
+  "scriptPath": "scripts/chatgpt/P29.pine"
+}

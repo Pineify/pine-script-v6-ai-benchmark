@@ -1,0 +1,23 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P03",
+  "tier": "Tier 1: Core",
+  "category": "Volume & VWAP",
+  "title": "Anchored VWAP with ±1 and ±2 Standard Deviation Bands",
+  "timestamp": "2026-12-10T23:25:45.152Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 78,
+  "finalLines": 78,
+  "firstPassLatencyMs": 54718,
+  "totalLatencyMs": 54718,
+  "scriptPath": "scripts/gemini/P03.pine"
+}

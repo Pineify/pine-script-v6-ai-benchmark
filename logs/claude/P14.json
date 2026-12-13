@@ -1,0 +1,23 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P14",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Maps & Volume Profile",
+  "title": "Map-Based Rolling Volume-by-Price Profile (POC / VAH / VAL)",
+  "timestamp": "2026-12-10T23:28:48.818Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 145,
+  "finalLines": 145,
+  "firstPassLatencyMs": 43193,
+  "totalLatencyMs": 43193,
+  "scriptPath": "scripts/claude/P14.pine"
+}

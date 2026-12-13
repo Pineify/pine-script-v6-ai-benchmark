@@ -1,0 +1,44 @@
+{
+  "tool": "pineify",
+  "displayName": "Pineify (Pro Coding Agent)",
+  "modelId": "pineify/pro-agent (glm-5.3-flash + v6-ref + grammar_check)",
+  "promptId": "P30",
+  "tier": "Tier 3: Production Systems",
+  "category": "Cross-Sectional Ranking",
+  "title": "8-Symbol Multi-Horizon Relative Strength Leaderboard",
+  "timestamp": "2026-12-10T23:37:58.850Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 27,
+      "column": 125,
+      "message": "Mismatched input {unexpectedToken} expecting set {expecting}"
+    }
+  ],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 1,
+  "repairHistory": [
+    {
+      "round": 1,
+      "inputErrors": [
+        {
+          "row": 27,
+          "column": 125,
+          "message": "Mismatched input {unexpectedToken} expecting set {expecting}"
+        }
+      ],
+      "outputErrors": [],
+      "passed": true,
+      "latencyMs": 23405
+    }
+  ],
+  "firstPassLines": 117,
+  "finalLines": 114,
+  "firstPassLatencyMs": 26390,
+  "totalLatencyMs": 55620,
+  "scriptPath": "scripts/pineify/P30.pine",
+  "draft1ScriptPath": "scripts/pineify-draft1/P30.pine"
+}

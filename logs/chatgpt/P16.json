@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P16",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "MTF Non-Repainting S/R",
+  "title": "Non-Repainting Multi-Timeframe S/R Zones with Role Flips & PDH/PDL",
+  "timestamp": "2026-12-10T23:28:00.770Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 246,
+  "finalLines": 246,
+  "firstPassLatencyMs": 82426,
+  "totalLatencyMs": 82426,
+  "scriptPath": "scripts/chatgpt/P16.pine"
+}

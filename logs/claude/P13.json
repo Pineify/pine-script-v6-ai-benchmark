@@ -1,0 +1,23 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P13",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "UDT & Methods",
+  "title": "UDT + Method Order Block Tracker with Bounded Box Pool",
+  "timestamp": "2026-12-10T23:28:04.270Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 189,
+  "finalLines": 189,
+  "firstPassLatencyMs": 37232,
+  "totalLatencyMs": 37232,
+  "scriptPath": "scripts/claude/P13.pine"
+}

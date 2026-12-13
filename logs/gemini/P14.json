@@ -1,0 +1,45 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P14",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Maps & Volume Profile",
+  "title": "Map-Based Rolling Volume-by-Price Profile (POC / VAH / VAL)",
+  "timestamp": "2026-12-10T23:30:55.529Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 2,
+  "firstPassErrors": [
+    {
+      "row": 15,
+      "column": 16,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 16,
+      "column": 16,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 2,
+  "finalErrors": [
+    {
+      "row": 15,
+      "column": 16,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 16,
+      "column": 16,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 115,
+  "finalLines": 115,
+  "firstPassLatencyMs": 66535,
+  "totalLatencyMs": 66535,
+  "scriptPath": "scripts/gemini/P14.pine"
+}

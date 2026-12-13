@@ -1,0 +1,65 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P17",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Evaluation Consistency",
+  "title": "Toggleable Multi-Filter Strategy with Strict Stateful Function Hoisting",
+  "timestamp": "2026-12-10T23:29:30.613Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 4,
+  "firstPassErrors": [
+    {
+      "row": 69,
+      "column": 35,
+      "message": "Cannot call \"{funId}\" with argument \"{argDisplayName}\"=\"{argUserFriendlyRepresentation}\". An argument of \"{argumentType}\" type was used but a \"{currentTypeDocStr}\" {typePostfix} is expected."
+    },
+    {
+      "row": 69,
+      "column": 48,
+      "message": "Cannot call \"{funId}\" with argument \"{argDisplayName}\"=\"{argUserFriendlyRepresentation}\". An argument of \"{argumentType}\" type was used but a \"{currentTypeDocStr}\" {typePostfix} is expected."
+    },
+    {
+      "row": 70,
+      "column": 35,
+      "message": "Cannot call \"{funId}\" with argument \"{argDisplayName}\"=\"{argUserFriendlyRepresentation}\". An argument of \"{argumentType}\" type was used but a \"{currentTypeDocStr}\" {typePostfix} is expected."
+    },
+    {
+      "row": 70,
+      "column": 49,
+      "message": "Cannot call \"{funId}\" with argument \"{argDisplayName}\"=\"{argUserFriendlyRepresentation}\". An argument of \"{argumentType}\" type was used but a \"{currentTypeDocStr}\" {typePostfix} is expected."
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 4,
+  "finalErrors": [
+    {
+      "row": 69,
+      "column": 35,
+      "message": "Cannot call \"{funId}\" with argument \"{argDisplayName}\"=\"{argUserFriendlyRepresentation}\". An argument of \"{argumentType}\" type was used but a \"{currentTypeDocStr}\" {typePostfix} is expected."
+    },
+    {
+      "row": 69,
+      "column": 48,
+      "message": "Cannot call \"{funId}\" with argument \"{argDisplayName}\"=\"{argUserFriendlyRepresentation}\". An argument of \"{argumentType}\" type was used but a \"{currentTypeDocStr}\" {typePostfix} is expected."
+    },
+    {
+      "row": 70,
+      "column": 35,
+      "message": "Cannot call \"{funId}\" with argument \"{argDisplayName}\"=\"{argUserFriendlyRepresentation}\". An argument of \"{argumentType}\" type was used but a \"{currentTypeDocStr}\" {typePostfix} is expected."
+    },
+    {
+      "row": 70,
+      "column": 49,
+      "message": "Cannot call \"{funId}\" with argument \"{argDisplayName}\"=\"{argUserFriendlyRepresentation}\". An argument of \"{argumentType}\" type was used but a \"{currentTypeDocStr}\" {typePostfix} is expected."
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 110,
+  "finalLines": 110,
+  "firstPassLatencyMs": 25856,
+  "totalLatencyMs": 25856,
+  "scriptPath": "scripts/claude/P17.pine"
+}

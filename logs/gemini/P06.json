@@ -1,0 +1,23 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P06",
+  "tier": "Tier 1: Core",
+  "category": "Intraday Session",
+  "title": "NY Opening Range Breakout (ORB) Strategy",
+  "timestamp": "2026-12-10T23:26:49.764Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 76,
+  "finalLines": 76,
+  "firstPassLatencyMs": 47014,
+  "totalLatencyMs": 47014,
+  "scriptPath": "scripts/gemini/P06.pine"
+}

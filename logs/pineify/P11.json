@@ -1,0 +1,124 @@
+{
+  "tool": "pineify",
+  "displayName": "Pineify (Pro Coding Agent)",
+  "modelId": "pineify/pro-agent (glm-5.3-flash + v6-ref + grammar_check)",
+  "promptId": "P11",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Dynamic Requests",
+  "title": "Pine v6 Dynamic Request Loop Across 4 Timeframes",
+  "timestamp": "2026-12-10T23:30:15.686Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 95,
+      "column": 1,
+      "message": "\"{text}\" is not a valid method keyword"
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 1,
+  "finalErrors": [
+    {
+      "row": 77,
+      "column": 10,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    }
+  ],
+  "fixRounds": 3,
+  "repairHistory": [
+    {
+      "round": 1,
+      "inputErrors": [
+        {
+          "row": 95,
+          "column": 1,
+          "message": "\"{text}\" is not a valid method keyword"
+        }
+      ],
+      "outputErrors": [
+        {
+          "row": 36,
+          "column": 5,
+          "message": "Could not find {kind} '{fullName}'"
+        }
+      ],
+      "passed": false,
+      "latencyMs": 40707
+    },
+    {
+      "round": 2,
+      "inputErrors": [
+        {
+          "row": 36,
+          "column": 5,
+          "message": "Could not find {kind} '{fullName}'"
+        }
+      ],
+      "outputErrors": [
+        {
+          "row": 65,
+          "column": 11,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        },
+        {
+          "row": 65,
+          "column": 41,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        },
+        {
+          "row": 66,
+          "column": 11,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        },
+        {
+          "row": 66,
+          "column": 37,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        }
+      ],
+      "passed": false,
+      "latencyMs": 27172
+    },
+    {
+      "round": 3,
+      "inputErrors": [
+        {
+          "row": 65,
+          "column": 11,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        },
+        {
+          "row": 65,
+          "column": 41,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        },
+        {
+          "row": 66,
+          "column": 11,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        },
+        {
+          "row": 66,
+          "column": 37,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        }
+      ],
+      "outputErrors": [
+        {
+          "row": 77,
+          "column": 10,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        }
+      ],
+      "passed": false,
+      "latencyMs": 28325
+    }
+  ],
+  "firstPassLines": 143,
+  "finalLines": 161,
+  "firstPassLatencyMs": 39261,
+  "totalLatencyMs": 158830,
+  "scriptPath": "scripts/pineify/P11.pine",
+  "draft1ScriptPath": "scripts/pineify-draft1/P11.pine"
+}

@@ -1,0 +1,54 @@
+{
+  "tool": "pineify",
+  "displayName": "Pineify (Pro Coding Agent)",
+  "modelId": "pineify/pro-agent (glm-5.3-flash + v6-ref + grammar_check)",
+  "promptId": "P05",
+  "tier": "Tier 1: Core",
+  "category": "Volatility",
+  "title": "Bollinger Band / Keltner Channel Squeeze Momentum Indicator",
+  "timestamp": "2026-12-10T23:26:26.589Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 2,
+  "firstPassErrors": [
+    {
+      "row": 35,
+      "column": 52,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 36,
+      "column": 52,
+      "message": "Undeclared identifier \"{identifier}\""
+    }
+  ],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 1,
+  "repairHistory": [
+    {
+      "round": 1,
+      "inputErrors": [
+        {
+          "row": 35,
+          "column": 52,
+          "message": "Undeclared identifier \"{identifier}\""
+        },
+        {
+          "row": 36,
+          "column": 52,
+          "message": "Undeclared identifier \"{identifier}\""
+        }
+      ],
+      "outputErrors": [],
+      "passed": true,
+      "latencyMs": 10984
+    }
+  ],
+  "firstPassLines": 59,
+  "finalLines": 58,
+  "firstPassLatencyMs": 23800,
+  "totalLatencyMs": 55830,
+  "scriptPath": "scripts/pineify/P05.pine",
+  "draft1ScriptPath": "scripts/pineify-draft1/P05.pine"
+}

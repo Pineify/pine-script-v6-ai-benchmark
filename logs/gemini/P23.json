@@ -1,0 +1,23 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P23",
+  "tier": "Tier 3: Production Systems",
+  "category": "Smart Money Concepts",
+  "title": "Fair Value Gap (FVG) + Liquidity Sweep Mitigation Strategy",
+  "timestamp": "2026-12-10T23:37:02.554Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 111,
+  "finalLines": 111,
+  "firstPassLatencyMs": 135975,
+  "totalLatencyMs": 135975,
+  "scriptPath": "scripts/gemini/P23.pine"
+}

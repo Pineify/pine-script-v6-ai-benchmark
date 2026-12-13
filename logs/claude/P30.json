@@ -1,0 +1,45 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P30",
+  "tier": "Tier 3: Production Systems",
+  "category": "Cross-Sectional Ranking",
+  "title": "8-Symbol Multi-Horizon Relative Strength Leaderboard",
+  "timestamp": "2026-12-10T23:35:33.579Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 2,
+  "firstPassErrors": [
+    {
+      "row": 130,
+      "column": 22,
+      "message": "Could not find {kind} '{fullName}'"
+    },
+    {
+      "row": 130,
+      "column": 17,
+      "message": "Undeclared identifier \"{identifier}\""
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 2,
+  "finalErrors": [
+    {
+      "row": 130,
+      "column": 22,
+      "message": "Could not find {kind} '{fullName}'"
+    },
+    {
+      "row": 130,
+      "column": 17,
+      "message": "Undeclared identifier \"{identifier}\""
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 150,
+  "finalLines": 150,
+  "firstPassLatencyMs": 32137,
+  "totalLatencyMs": 32137,
+  "scriptPath": "scripts/claude/P30.pine"
+}

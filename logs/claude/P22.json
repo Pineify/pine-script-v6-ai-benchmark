@@ -1,0 +1,45 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P22",
+  "tier": "Tier 3: Production Systems",
+  "category": "Prop Firm Risk Guard",
+  "title": "Prop Firm Daily Loss & Trailing Drawdown Guard Strategy",
+  "timestamp": "2026-12-10T23:40:06.907Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 2,
+  "firstPassErrors": [
+    {
+      "row": 204,
+      "column": 1,
+      "message": "\"alertcondition()\" has no effect inside strategies."
+    },
+    {
+      "row": 205,
+      "column": 1,
+      "message": "\"alertcondition()\" has no effect inside strategies."
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 2,
+  "finalErrors": [
+    {
+      "row": 204,
+      "column": 1,
+      "message": "\"alertcondition()\" has no effect inside strategies."
+    },
+    {
+      "row": 205,
+      "column": 1,
+      "message": "\"alertcondition()\" has no effect inside strategies."
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 205,
+  "finalLines": 205,
+  "firstPassLatencyMs": 27033,
+  "totalLatencyMs": 27033,
+  "scriptPath": "scripts/claude/P22.pine"
+}

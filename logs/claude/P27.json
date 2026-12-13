@@ -1,0 +1,23 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P27",
+  "tier": "Tier 3: Production Systems",
+  "category": "Session Liquidity",
+  "title": "Asia / London / NY Killzone Range Boxes & Midpoint Tracker",
+  "timestamp": "2026-12-10T23:36:16.920Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 164,
+  "finalLines": 164,
+  "firstPassLatencyMs": 128108,
+  "totalLatencyMs": 128108,
+  "scriptPath": "scripts/claude/P27.pine"
+}

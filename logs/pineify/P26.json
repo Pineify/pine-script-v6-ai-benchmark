@@ -1,0 +1,104 @@
+{
+  "tool": "pineify",
+  "displayName": "Pineify (Pro Coding Agent)",
+  "modelId": "pineify/pro-agent (glm-5.3-flash + v6-ref + grammar_check)",
+  "promptId": "P26",
+  "tier": "Tier 3: Production Systems",
+  "category": "Regime Classifier",
+  "title": "Enum-Driven 6-Line MA Ribbon & Trend Regime Classifier",
+  "timestamp": "2026-12-10T23:35:48.140Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 7,
+  "firstPassErrors": [
+    {
+      "row": 21,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 22,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 23,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 24,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 25,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 26,
+      "column": 24,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 27,
+      "column": 12,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    }
+  ],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 1,
+  "repairHistory": [
+    {
+      "round": 1,
+      "inputErrors": [
+        {
+          "row": 21,
+          "column": 24,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        },
+        {
+          "row": 22,
+          "column": 24,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        },
+        {
+          "row": 23,
+          "column": 24,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        },
+        {
+          "row": 24,
+          "column": 24,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        },
+        {
+          "row": 25,
+          "column": 24,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        },
+        {
+          "row": 26,
+          "column": 24,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        },
+        {
+          "row": 27,
+          "column": 12,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        }
+      ],
+      "outputErrors": [],
+      "passed": true,
+      "latencyMs": 24977
+    }
+  ],
+  "firstPassLines": 98,
+  "finalLines": 137,
+  "firstPassLatencyMs": 26050,
+  "totalLatencyMs": 55943,
+  "scriptPath": "scripts/pineify/P26.pine",
+  "draft1ScriptPath": "scripts/pineify-draft1/P26.pine"
+}

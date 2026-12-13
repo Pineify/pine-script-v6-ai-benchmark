@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P10",
+  "tier": "Tier 1: Core",
+  "category": "Risk Visuals",
+  "title": "ATR Chandelier Trailing Stop State Machine Overlay",
+  "timestamp": "2026-12-10T23:25:57.211Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 48,
+  "finalLines": 48,
+  "firstPassLatencyMs": 13971,
+  "totalLatencyMs": 13971,
+  "scriptPath": "scripts/chatgpt/P10.pine"
+}

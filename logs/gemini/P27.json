@@ -1,0 +1,95 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P27",
+  "tier": "Tier 3: Production Systems",
+  "category": "Session Liquidity",
+  "title": "Asia / London / NY Killzone Range Boxes & Midpoint Tracker",
+  "timestamp": "2026-12-10T23:38:20.726Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 7,
+  "firstPassErrors": [
+    {
+      "row": 33,
+      "column": 83,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 33,
+      "column": 103,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 34,
+      "column": 81,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 34,
+      "column": 101,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 35,
+      "column": 79,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 35,
+      "column": 99,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 98,
+      "column": 9,
+      "message": "Could not find {kind} '{fullName}'"
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 7,
+  "finalErrors": [
+    {
+      "row": 33,
+      "column": 83,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 33,
+      "column": 103,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 34,
+      "column": 81,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 34,
+      "column": 101,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 35,
+      "column": 79,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 35,
+      "column": 99,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 98,
+      "column": 9,
+      "message": "Could not find {kind} '{fullName}'"
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 100,
+  "finalLines": 100,
+  "firstPassLatencyMs": 149113,
+  "totalLatencyMs": 149113,
+  "scriptPath": "scripts/gemini/P27.pine"
+}

@@ -1,0 +1,63 @@
+{
+  "tool": "pineify",
+  "displayName": "Pineify (Pro Coding Agent)",
+  "modelId": "pineify/pro-agent (glm-5.3-flash + v6-ref + grammar_check)",
+  "promptId": "P15",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Polylines & Chart Points",
+  "title": "Polyline Quadratic Regression Channel with ATR Bands",
+  "timestamp": "2026-12-10T23:31:04.472Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 46,
+      "column": 19,
+      "message": "Value with NA type cannot be assigned to a variable that was defined without type keyword"
+    }
+  ],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 2,
+  "repairHistory": [
+    {
+      "round": 1,
+      "inputErrors": [
+        {
+          "row": 46,
+          "column": 19,
+          "message": "Value with NA type cannot be assigned to a variable that was defined without type keyword"
+        }
+      ],
+      "outputErrors": [
+        {
+          "row": 78,
+          "column": 21,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        }
+      ],
+      "passed": false,
+      "latencyMs": 16017
+    },
+    {
+      "round": 2,
+      "inputErrors": [
+        {
+          "row": 78,
+          "column": 21,
+          "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+        }
+      ],
+      "outputErrors": [],
+      "passed": true,
+      "latencyMs": 17013
+    }
+  ],
+  "firstPassLines": 95,
+  "finalLines": 105,
+  "firstPassLatencyMs": 20920,
+  "totalLatencyMs": 91754,
+  "scriptPath": "scripts/pineify/P15.pine",
+  "draft1ScriptPath": "scripts/pineify-draft1/P15.pine"
+}

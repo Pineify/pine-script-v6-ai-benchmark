@@ -1,0 +1,35 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P11",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Dynamic Requests",
+  "title": "Pine v6 Dynamic Request Loop Across 4 Timeframes",
+  "timestamp": "2026-12-10T23:27:22.918Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 83,
+      "column": 10,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 1,
+  "finalErrors": [
+    {
+      "row": 83,
+      "column": 10,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 197,
+  "finalLines": 197,
+  "firstPassLatencyMs": 48647,
+  "totalLatencyMs": 48647,
+  "scriptPath": "scripts/claude/P11.pine"
+}

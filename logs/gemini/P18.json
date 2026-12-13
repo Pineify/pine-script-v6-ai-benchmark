@@ -1,0 +1,23 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P18",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Matrix API",
+  "title": "4x4 Rolling Return Correlation Matrix Heatmap",
+  "timestamp": "2026-12-10T23:33:55.970Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 101,
+  "finalLines": 101,
+  "firstPassLatencyMs": 142143,
+  "totalLatencyMs": 142143,
+  "scriptPath": "scripts/gemini/P18.pine"
+}

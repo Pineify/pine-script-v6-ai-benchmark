@@ -1,0 +1,23 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P01",
+  "tier": "Tier 1: Core",
+  "category": "Strategy Basics",
+  "title": "EMA 20/50 Crossover Long-Only Strategy",
+  "timestamp": "2026-12-10T23:25:07.407Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 25,
+  "finalLines": 25,
+  "firstPassLatencyMs": 17068,
+  "totalLatencyMs": 17068,
+  "scriptPath": "scripts/gemini/P01.pine"
+}

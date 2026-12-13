@@ -1,0 +1,95 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P19",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Pine v6 Enums & Formatting",
+  "title": "Enum-Driven Volatility Envelope with Dynamic Text Formatting",
+  "timestamp": "2026-12-10T23:30:12.328Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 7,
+  "firstPassErrors": [
+    {
+      "row": 43,
+      "column": 23,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 44,
+      "column": 23,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 45,
+      "column": 23,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 46,
+      "column": 23,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 47,
+      "column": 23,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 51,
+      "column": 29,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 52,
+      "column": 29,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 7,
+  "finalErrors": [
+    {
+      "row": 43,
+      "column": 23,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 44,
+      "column": 23,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 45,
+      "column": 23,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 46,
+      "column": 23,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 47,
+      "column": 23,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 51,
+      "column": 29,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    },
+    {
+      "row": 52,
+      "column": 29,
+      "message": "The function \"{functionName}\" should be called on each calculation for consistency. It is recommended to extract the call from this scope"
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 100,
+  "finalLines": 100,
+  "firstPassLatencyMs": 22239,
+  "totalLatencyMs": 22239,
+  "scriptPath": "scripts/claude/P19.pine"
+}

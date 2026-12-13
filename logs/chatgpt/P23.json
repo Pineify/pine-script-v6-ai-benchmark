@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P23",
+  "tier": "Tier 3: Production Systems",
+  "category": "Smart Money Concepts",
+  "title": "Fair Value Gap (FVG) + Liquidity Sweep Mitigation Strategy",
+  "timestamp": "2026-12-10T23:28:30.501Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 113,
+  "finalLines": 113,
+  "firstPassLatencyMs": 27818,
+  "totalLatencyMs": 27818,
+  "scriptPath": "scripts/chatgpt/P23.pine"
+}

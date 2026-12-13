@@ -1,0 +1,35 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P26",
+  "tier": "Tier 3: Production Systems",
+  "category": "Regime Classifier",
+  "title": "Enum-Driven 6-Line MA Ribbon & Trend Regime Classifier",
+  "timestamp": "2026-12-10T23:34:06.164Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 130,
+      "column": 1,
+      "message": "\"{typeKeyword}\" is not a valid type keyword."
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 1,
+  "finalErrors": [
+    {
+      "row": 130,
+      "column": 1,
+      "message": "\"{typeKeyword}\" is not a valid type keyword."
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 161,
+  "finalLines": 161,
+  "firstPassLatencyMs": 30584,
+  "totalLatencyMs": 30584,
+  "scriptPath": "scripts/claude/P26.pine"
+}

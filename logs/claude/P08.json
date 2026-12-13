@@ -1,0 +1,23 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P08",
+  "tier": "Tier 1: Core",
+  "category": "Composite Indicator",
+  "title": "Weighted Multi-Oscillator Confluence Score (RSI + Stoch + CCI)",
+  "timestamp": "2026-12-10T23:26:22.568Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 67,
+  "finalLines": 67,
+  "firstPassLatencyMs": 18381,
+  "totalLatencyMs": 18381,
+  "scriptPath": "scripts/claude/P08.pine"
+}

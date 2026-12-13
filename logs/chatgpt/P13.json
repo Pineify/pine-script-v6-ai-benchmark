@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P13",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "UDT & Methods",
+  "title": "UDT + Method Order Block Tracker with Bounded Box Pool",
+  "timestamp": "2026-12-10T23:26:28.240Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 85,
+  "finalLines": 85,
+  "firstPassLatencyMs": 14262,
+  "totalLatencyMs": 14262,
+  "scriptPath": "scripts/chatgpt/P13.pine"
+}

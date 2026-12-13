@@ -1,0 +1,23 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P09",
+  "tier": "Tier 1: Core",
+  "category": "Price Action",
+  "title": "Inside Bar & Fakey False-Breakout Pattern Indicator",
+  "timestamp": "2026-12-10T23:28:13.407Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 160,
+  "finalLines": 160,
+  "firstPassLatencyMs": 119495,
+  "totalLatencyMs": 119495,
+  "scriptPath": "scripts/claude/P09.pine"
+}

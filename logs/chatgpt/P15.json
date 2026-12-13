@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P15",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Polylines & Chart Points",
+  "title": "Polyline Quadratic Regression Channel with ATR Bands",
+  "timestamp": "2026-12-10T23:26:59.933Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 88,
+  "finalLines": 88,
+  "firstPassLatencyMs": 19991,
+  "totalLatencyMs": 19991,
+  "scriptPath": "scripts/chatgpt/P15.pine"
+}

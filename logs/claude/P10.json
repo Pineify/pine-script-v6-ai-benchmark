@@ -1,0 +1,45 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P10",
+  "tier": "Tier 1: Core",
+  "category": "Risk Visuals",
+  "title": "ATR Chandelier Trailing Stop State Machine Overlay",
+  "timestamp": "2026-12-10T23:27:13.323Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 2,
+  "firstPassErrors": [
+    {
+      "row": 60,
+      "column": 74,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 61,
+      "column": 74,
+      "message": "Undeclared identifier \"{identifier}\""
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 2,
+  "finalErrors": [
+    {
+      "row": 60,
+      "column": 74,
+      "message": "Undeclared identifier \"{identifier}\""
+    },
+    {
+      "row": 61,
+      "column": 74,
+      "message": "Undeclared identifier \"{identifier}\""
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 74,
+  "finalLines": 74,
+  "firstPassLatencyMs": 38153,
+  "totalLatencyMs": 38153,
+  "scriptPath": "scripts/claude/P10.pine"
+}

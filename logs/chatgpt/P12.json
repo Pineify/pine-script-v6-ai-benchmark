@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P12",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Strict Typing & Screener",
+  "title": "Strict Boolean Multi-Symbol 5-Filter Screener Table",
+  "timestamp": "2026-12-10T23:26:30.349Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 68,
+  "finalLines": 68,
+  "firstPassLatencyMs": 19574,
+  "totalLatencyMs": 19574,
+  "scriptPath": "scripts/chatgpt/P12.pine"
+}

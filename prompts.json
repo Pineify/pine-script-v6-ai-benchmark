@@ -1,0 +1,242 @@
+[
+  {
+    "id": "P01",
+    "tier": "Tier 1: Core",
+    "category": "Strategy Basics",
+    "title": "EMA 20/50 Crossover Long-Only Strategy",
+    "v6_targets": ["strategy()", "ta.crossover", "bar-close fills", "commission/slippage"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 strategy using a 20-period EMA and a 50-period EMA of closing prices on the chart timeframe. Enter long only when the fast EMA crosses above the slow EMA on a confirmed bar close, allow one position at a time, and close the long position on the opposite confirmed crossover without opening a short. Make both EMA lengths adjustable inputs, plot both EMAs, and configure visible commission (0.05%) and slippage (1 tick) settings."
+  },
+  {
+    "id": "P02",
+    "tier": "Tier 1: Core",
+    "category": "Oscillators & Divergence",
+    "title": "RSI Regular Bullish & Bearish Divergence Detector",
+    "v6_targets": ["ta.rsi", "ta.pivotlow", "ta.pivothigh", "line.new", "alertcondition"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 non-overlay indicator that calculates a 14-period RSI and detects regular bullish divergence (price makes a lower pivot low while RSI makes a higher pivot low) and regular bearish divergence (price makes a higher pivot high while RSI makes a lower pivot high) using configurable pivot left/right bars and lookback bar-range bounds. Plot the RSI with 70/30 bands, draw divergence lines and labels on the RSI pane, and add alertconditions for bullish and bearish divergence."
+  },
+  {
+    "id": "P03",
+    "tier": "Tier 1: Core",
+    "category": "Volume & VWAP",
+    "title": "Anchored VWAP with ±1 and ±2 Standard Deviation Bands",
+    "v6_targets": ["ta.vwap", "timeframe.change", "fill()", "input.string"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator that plots an anchored VWAP with configurable anchor period ('Session', 'Week', 'Month') along with ±1 and ±2 standard deviation bands. Compute variance properly without negative sqrt errors, shade the ±1 and ±2 band zones using transparent fills, and include a reset toggle."
+  },
+  {
+    "id": "P04",
+    "tier": "Tier 1: Core",
+    "category": "Trend Strategy",
+    "title": "Supertrend + ADX Trend Filter Strategy with ATR Brackets",
+    "v6_targets": ["ta.supertrend", "ta.dmi", "ta.atr", "strategy.exit", "risk sizing"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay strategy that enters long when Supertrend flips bullish and ADX(14) is above a configurable threshold (default 20), and enters short when Supertrend flips bearish with ADX above the threshold. Size each trade to risk a configurable percentage of strategy equity based on a 2x ATR stop-loss distance, set a 3x ATR take-profit via strategy.exit, and plot the Supertrend line plus active stop-loss and take-profit levels."
+  },
+  {
+    "id": "P05",
+    "tier": "Tier 1: Core",
+    "category": "Volatility",
+    "title": "Bollinger Band / Keltner Channel Squeeze Momentum Indicator",
+    "v6_targets": ["ta.bb", "ta.kc", "ta.linreg", "plot.style_columns"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 non-overlay indicator implementing a Bollinger Bands inside Keltner Channels squeeze detector with linear-regression momentum histogram. Color histogram bars by four states (positive rising, positive falling, negative falling, negative rising), plot zero-line dots showing squeeze-on vs squeeze-released states, and add alertconditions for bullish and bearish squeeze fire."
+  },
+  {
+    "id": "P06",
+    "tier": "Tier 1: Core",
+    "category": "Intraday Session",
+    "title": "NY Opening Range Breakout (ORB) Strategy",
+    "v6_targets": ["time()", "box.new", "session timezone", "daily trade cap", "EOD close"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay strategy for a New York cash session Opening Range Breakout (default 0930-1000 in America/New_York). Record the opening range high and low, draw a shaded box for the opening range, enter long on a confirmed close above OR high or short below OR low, cap entries to at most 1 trade per day, set stop-loss at the opposite side of the OR and take-profit at 2x OR range, and flatten any open position before 15:55 America/New_York."
+  },
+  {
+    "id": "P07",
+    "tier": "Tier 1: Core",
+    "category": "Multi-Stage Exits",
+    "title": "MACD + EMA 200 Pullback Strategy with Partial TP & Breakeven",
+    "v6_targets": ["ta.macd", "ta.ema", "partial strategy.exit", "breakeven trailing"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay strategy that buys when price is above the 200 EMA and MACD line crosses above the signal line below zero, and shorts when price is below the 200 EMA and MACD crosses below signal above zero. Place initial stop-loss at 1.5x ATR, take 50% partial profit at 1.5R, move the remaining position's stop to breakeven once 1.5R is reached, and trail the runner using a 2x ATR trailing stop."
+  },
+  {
+    "id": "P08",
+    "tier": "Tier 1: Core",
+    "category": "Composite Indicator",
+    "title": "Weighted Multi-Oscillator Confluence Score (RSI + Stoch + CCI)",
+    "v6_targets": ["ta.rsi", "ta.stoch", "ta.cci", "hline", "fill"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 non-overlay indicator that combines RSI(14), smoothed Stochastic %K(14,3), and CCI(20) normalized cleanly onto a 0-100 scale using user-adjustable weights. Plot the composite confluence line, a 5-period signal EMA, shaded overbought (>75) and oversold (<25) zones, and background highlights when all three components agree on overbought or oversold conditions."
+  },
+  {
+    "id": "P09",
+    "tier": "Tier 1: Core",
+    "category": "Price Action",
+    "title": "Inside Bar & Fakey False-Breakout Pattern Indicator",
+    "v6_targets": ["barcolor", "plotshape", "line.new", "alertcondition"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator that identifies inside bars (high <= high[1] and low >= low[1]) and bullish/bearish Fakey patterns (an inside bar followed by a false breakout beyond the mother bar that closes back inside or breaks the opposite side within 2 bars). Highlight inside bars with distinct bar colors, mark Fakey triggers with shapes and labels, extend mother-bar high/low breakout levels, and provide alerts."
+  },
+  {
+    "id": "P10",
+    "tier": "Tier 1: Core",
+    "category": "Risk Visuals",
+    "title": "ATR Chandelier Trailing Stop State Machine Overlay",
+    "v6_targets": ["var state", "ta.highest", "ta.lowest", "plot.style_linebr", "alertcondition"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator implementing an ATR Chandelier Exit trailing stop with configurable lookback (22) and ATR multiplier (3.0). Maintain a non-repainting directional state machine that ratchets the long stop upward only and short stop downward only until price closes across the stop, flip cleanly between green long stops and red short stops without diagonal connector artifacts, mark flip points, and add alertconditions."
+  },
+  {
+    "id": "P11",
+    "tier": "Tier 2: Pine v6 Semantics",
+    "category": "Dynamic Requests",
+    "title": "Pine v6 Dynamic Request Loop Across 4 Timeframes",
+    "v6_targets": ["v6 dynamic request.security", "for loop", "array<string>", "table"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator that takes 4 user-configurable timeframes stored in an array<string> and uses Pine Script v6 dynamic request.security() inside a for loop (with non-repainting closed-bar values and barmerge.lookahead_off) to fetch EMA trend direction, RSI(14), and ATR% for each timeframe. Render the results in a clean top-right dashboard table on barstate.islast and show an overall MTF alignment score."
+  },
+  {
+    "id": "P12",
+    "tier": "Tier 2: Pine v6 Semantics",
+    "category": "Strict Typing & Screener",
+    "title": "Strict Boolean Multi-Symbol 5-Filter Screener Table",
+    "v6_targets": ["v6 strict bool", "tuple request.security", "na safety", "table"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator that screens 6 user-configurable symbols on a selectable timeframe using tuple-packed request.security() calls. Evaluate 5 strictly typed boolean filters per symbol (above EMA 50, EMA 20 > EMA 50, RSI between 45 and 70, volume > 1.2x 20-SMA volume, positive 5-bar ROC) without any implicit na-to-bool coercion, compute a 0-5 pass count, and render a color-coded screener table on barstate.islast."
+  },
+  {
+    "id": "P13",
+    "tier": "Tier 2: Pine v6 Semantics",
+    "category": "UDT & Methods",
+    "title": "UDT + Method Order Block Tracker with Bounded Box Pool",
+    "v6_targets": ["type UDT", "method", "array<UDT>", "box.delete", "max_boxes_count"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator using a custom User-Defined Type (type OrderBlock) and custom methods (method) to detect bullish and bearish order blocks (last opposite candle before an impulsive displacement candle exceeding 1.5x ATR). Store active order blocks in an array<OrderBlock>, automatically mark and delete mitigated boxes when price closes through them, enforce a configurable maximum active box cap with proper box.delete() cleanup, and declare max_boxes_count = 500."
+  },
+  {
+    "id": "P14",
+    "tier": "Tier 2: Pine v6 Semantics",
+    "category": "Maps & Volume Profile",
+    "title": "Map-Based Rolling Volume-by-Price Profile (POC / VAH / VAL)",
+    "v6_targets": ["map.new<int, float>", "map.keys", "box.new", "barstate.islast"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator that uses a Pine Script v6 map<int, float> on barstate.islast to build a rolling N-bar (default 150) Volume-by-Price profile split into configurable price rows (default 24). Calculate the Point of Control (POC) and 70% Value Area High (VAH) and Value Area Low (VAL), draw horizontal histogram boxes on the right side of the lookback window with proper object cleanup, and plot POC/VAH/VAL reference lines."
+  },
+  {
+    "id": "P15",
+    "tier": "Tier 2: Pine v6 Semantics",
+    "category": "Polylines & Chart Points",
+    "title": "Polyline Quadratic Regression Channel with ATR Bands",
+    "v6_targets": ["polyline.new", "chart.point.from_index", "array<chart.point>", "polyline.delete"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator that fits a 2nd-degree polynomial (quadratic) regression curve over the last N bars (default 80) on barstate.islast by solving the 3x3 normal equations. Build arrays of chart.point.from_index() points for the fitted curve plus upper and lower ±2x ATR envelope curves, render them with polyline.new() (deleting prior polylines each update), and color the centerline by its right-end slope."
+  },
+  {
+    "id": "P16",
+    "tier": "Tier 2: Pine v6 Semantics",
+    "category": "MTF Non-Repainting S/R",
+    "title": "Non-Repainting Multi-Timeframe S/R Zones with Role Flips & PDH/PDL",
+    "v6_targets": ["request.security [1] lookahead_off", "type Zone", "box/line/label pooling", "alertcondition"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator that detects confirmed swing high/low pivots on the chart timeframe plus two higher timeframes (default 1H and 4H) without repainting (strictly closed prior HTF bar [1] with barmerge.lookahead_off). Merge nearby pivots within a configurable ATR multiple into touch-counted zones using a UDT array, track support/resistance polarity flips on bar close, display up to N nearest zones per side plus Previous Day High/Low lines, and include a top-right HUD table and 4 alertconditions."
+  },
+  {
+    "id": "P17",
+    "tier": "Tier 2: Pine v6 Semantics",
+    "category": "Evaluation Consistency",
+    "title": "Toggleable Multi-Filter Strategy with Strict Stateful Function Hoisting",
+    "v6_targets": ["hoisting ta.*", "short-circuit safety", "conditional filter toggles", "strategy()"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay strategy with 4 independently toggleable entry filters (useEmaCross, useRsiFilter, useAdxFilter, useVwapFilter) plus an optional ATR trailing stop toggle. Ensure every stateful built-in call (ta.crossover, ta.crossunder, ta.ema, ta.rsi, ta.dmi, ta.vwap, ta.atr, ta.highest, ta.lowest) is evaluated unconditionally on every bar outside if blocks, ternary operators, and short-circuit boolean expressions so Pine v6 emits zero consistency errors."
+  },
+  {
+    "id": "P18",
+    "tier": "Tier 2: Pine v6 Semantics",
+    "category": "Matrix API",
+    "title": "4x4 Rolling Return Correlation Matrix Heatmap",
+    "v6_targets": ["matrix.new<float>", "matrix.set", "matrix.get", "request.security", "table"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator that fetches daily closing log-returns for 4 user-configurable symbols (default SPY, QQQ, TLT, GLD), computes their rolling N-bar (default 60) Pearson correlation coefficients into a Pine Script v6 matrix<float> (4x4), and renders a color-graded heatmap table (green for +1, neutral near 0, red for -1) on barstate.islast."
+  },
+  {
+    "id": "P19",
+    "tier": "Tier 2: Pine v6 Semantics",
+    "category": "Pine v6 Enums & Formatting",
+    "title": "Enum-Driven Volatility Envelope with Dynamic Text Formatting",
+    "v6_targets": ["enum", "input.enum", "switch", "text_formatting", "linestyle"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator that defines two Pine v6 enums (MaKind: EMA, SMA, RMA, WMA, HMA; BandMode: ATR, StdDev, Percent) selected via input.enum() and dispatched with switch expressions. Plot the central moving average as a solid line and upper/lower bands as dashed lines (using Pine v6 plot linestyle, not deprecated v5 styles), and display a formatted status label using Pine v6 text_formatting."
+  },
+  {
+    "id": "P20",
+    "tier": "Tier 2: Pine v6 Semantics",
+    "category": "Intrabar Lower-TF Data",
+    "title": "Intrabar Volume Delta & Cumulative Delta via request.security_lower_tf",
+    "v6_targets": ["request.security_lower_tf", "array<float>", "for..in", "cumulative delta"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 non-overlay indicator that uses request.security_lower_tf() on a selectable lower timeframe (default '1') to inspect intrabar OHLCV arrays within each chart bar. Classify each lower-timeframe bar's volume as up-volume (close >= open) or down-volume (close < open), sum net intrabar volume delta per chart bar, plot delta columns plus a cumulative delta line with a 20-period EMA, and handle empty arrays safely."
+  },
+  {
+    "id": "P21",
+    "tier": "Tier 3: Production Systems",
+    "category": "Webhook Automation",
+    "title": "JSON Webhook Alert Payload Strategy with Dynamic Risk Parameters",
+    "v6_targets": ["str.format", "alert_message", "strategy.entry", "strategy.exit", "JSON escaping"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay strategy (Donchian + EMA trend filter) designed for automated webhook execution. Build valid JSON strings in Pine Script for every strategy.entry() and strategy.exit() alert_message containing action, ticker, timeframe, bar_time, entry_price, stop_loss, take_profit, risk_pct, and qty formatted cleanly with str.format() or string concatenation, plus a configurable webhook passphrase input and live order preview table."
+  },
+  {
+    "id": "P22",
+    "tier": "Tier 3: Production Systems",
+    "category": "Prop Firm Risk Guard",
+    "title": "Prop Firm Daily Loss & Trailing Drawdown Guard Strategy",
+    "v6_targets": ["strategy.equity", "strategy.netprofit", "daily reset", "risk lockout", "table"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay strategy that wraps an EMA/RSI breakout system inside a strict Prop Firm risk governor. Track day-start equity, realized + open daily PnL, and peak-to-trough trailing drawdown; automatically flatten positions and lock out new entries for the rest of the day if daily loss hits a configurable % limit (default 3%) or permanently halt trading if trailing drawdown hits the max limit (default 6%); show a live compliance HUD table."
+  },
+  {
+    "id": "P23",
+    "tier": "Tier 3: Production Systems",
+    "category": "Smart Money Concepts",
+    "title": "Fair Value Gap (FVG) + Liquidity Sweep Mitigation Strategy",
+    "v6_targets": ["type FVG", "array<FVG>", "swing sweep", "box cleanup", "strategy.exit"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay strategy that detects a liquidity sweep (wick beyond a confirmed swing low/high with close back inside) followed within 5 bars by a 3-candle Fair Value Gap (FVG) in the reversal direction. Store active FVG zones in a UDT array with chart boxes, trigger an entry when price retraces into an unmitigated FVG, set stop-loss beyond the sweep extreme and take-profit at 2R, and clean up mitigated or expired boxes."
+  },
+  {
+    "id": "P24",
+    "tier": "Tier 3: Production Systems",
+    "category": "Statistical Arbitrage",
+    "title": "Rolling Beta Pairs-Trading Z-Score Mean-Reversion Strategy",
+    "v6_targets": ["request.security", "math.log", "OLS beta", "Z-score", "time stop"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 non-overlay strategy that compares the chart symbol against a user-configurable benchmark/pair symbol (default 'NASDAQ:QQQ') fetched via non-repainting request.security(). Compute a rolling N-bar (default 60) OLS hedge ratio (beta) on log prices, build the residual spread and its rolling Z-score, enter long when Z-score crosses below -2.0 and short when above +2.0, exit when Z-score reverts to 0 or hits a ±3.5 stop-loss or a 15-bar time stop, and plot Z-score thresholds."
+  },
+  {
+    "id": "P25",
+    "tier": "Tier 3: Production Systems",
+    "category": "Strategy Diagnostics",
+    "title": "Rolling 20-Trade Walk-Forward Performance Dashboard Strategy",
+    "v6_targets": ["strategy.closedtrades", "strategy.closedtrades.profit", "rolling metrics", "table"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay strategy (Keltner Channel breakout) with an embedded rolling performance diagnostic dashboard. On barstate.islast, iterate over the last N closed trades (default 20) via strategy.closedtrades.* functions to compute rolling win rate, profit factor, average win/loss ratio, expectancy, and max consecutive losses, and display them alongside all-time net profit and drawdown in a bottom-right table."
+  },
+  {
+    "id": "P26",
+    "tier": "Tier 3: Production Systems",
+    "category": "Regime Classifier",
+    "title": "Enum-Driven 6-Line MA Ribbon & Trend Regime Classifier",
+    "v6_targets": ["enum", "input.enum", "switch", "barcolor", "bgcolor", "table"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator using a Pine v6 enum for MA type (EMA, SMA, WMA, RMA, HMA, VWMA) selected via input.enum(). Compute a 6-line ribbon (lengths 8, 13, 21, 34, 55, 89), score pairwise monotonic alignment from -6 (full bearish expansion) to +6 (full bullish expansion), classify market regime (Strong Bull, Weak Bull, Chop/Transition, Weak Bear, Strong Bear), color candles and faint background by regime, and show the regime & score in a compact HUD."
+  },
+  {
+    "id": "P27",
+    "tier": "Tier 3: Production Systems",
+    "category": "Session Liquidity",
+    "title": "Asia / London / NY Killzone Range Boxes & Midpoint Tracker",
+    "v6_targets": ["time() sessions", "box.new", "line.new", "object pool cap", "timezone"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator that tracks Asia (2000-0000), London (0200-0500), and New York (0700-1000) sessions in America/New_York time. Draw a distinct color-coded box for each session's live high/low range, extend the session high, low, and 50% midpoint lines into the next session, and maintain strict array caps (keeping only the last N sessions per killzone while calling box.delete and line.delete on evicted objects)."
+  },
+  {
+    "id": "P28",
+    "tier": "Tier 3: Production Systems",
+    "category": "Pyramiding Systems",
+    "title": "Donchian Turtle Breakout Strategy with 4-Unit Pyramiding",
+    "v6_targets": ["pyramiding = 4", "ta.highest/ta.lowest [1]", "ATR unit sizing", "breakeven shift"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay strategy implementing a classic Turtle Donchian breakout system with pyramiding = 4. Enter unit 1 on a confirmed close above the prior 20-bar highest high (long) or below the prior 20-bar lowest low (short), add up to 3 additional units every 0.5x ATR(20) favorable move, size each unit to risk 1% equity across a 2x ATR stop, exit on either the 2x ATR protective stop (trailed to average entry once 2+ units are open) or a 10-bar opposite Donchian exit."
+  },
+  {
+    "id": "P29",
+    "tier": "Tier 3: Production Systems",
+    "category": "Pattern Library & Log",
+    "title": "Multi-Pattern Candlestick Detector with HTF Trend & Last-5 Signal Log",
+    "v6_targets": ["typed functions", "request.security", "array<UDT> ring buffer", "table"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator that detects 4 price-action candlestick patterns (Bullish/Bearish Engulfing, Bullish/Bearish Pin Bar, Morning/Evening Star, Three White Soldiers/Three Black Crows) using modular typed functions, confirms signals against a higher-timeframe EMA(50) trend (non-repainting), plots markers on chart, and maintains a rolling ring buffer of the last 5 confirmed signals rendered in a table (bar time, pattern name, direction, price)."
+  },
+  {
+    "id": "P30",
+    "tier": "Tier 3: Production Systems",
+    "category": "Cross-Sectional Ranking",
+    "title": "8-Symbol Multi-Horizon Relative Strength Leaderboard",
+    "v6_targets": ["tuple request.security", "array.sort_indices", "barstate.islast", "table"],
+    "prompt": "Write a complete, standalone TradingView Pine Script v6 overlay indicator that ranks 8 user-configurable tickers against a benchmark ('AMEX:SPY') across 20-bar, 60-bar, and 120-bar return horizons using tuple-packed non-repainting daily request.security() calls (only 9 security calls total). Compute a weighted relative strength score (0.4*RS20 + 0.35*RS60 + 0.25*RS120), sort the 8 tickers descending via array.sort_indices(), and render a ranked leaderboard table on barstate.islast."
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P25",
+  "tier": "Tier 3: Production Systems",
+  "category": "Strategy Diagnostics",
+  "title": "Rolling 20-Trade Walk-Forward Performance Dashboard Strategy",
+  "timestamp": "2026-12-10T23:34:11.423Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 5,
+  "firstPassErrors": [
+    {
+      "row": 54,
+      "column": 33,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    },
+    {
+      "row": 55,
+      "column": 33,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    },
+    {
+      "row": 57,
+      "column": 35,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    },
+    {
+      "row": 58,
+      "column": 35,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    },
+    {
+      "row": 113,
+      "column": 4,
+      "message": "Strategies without \"calc_on_every_tick = true\" only calculate on confirmed chart bars. In this case, \"barstate.islast\" may not initially return \"true\" on realtime bars, as the last bar is unconfirmed until it closes. If you need to check whether a bar is the latest before it closes, enable \"calc_on_every_tick\" in the \"strategy()\" function."
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 5,
+  "finalErrors": [
+    {
+      "row": 54,
+      "column": 33,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    },
+    {
+      "row": 55,
+      "column": 33,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    },
+    {
+      "row": 57,
+      "column": 35,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    },
+    {
+      "row": 58,
+      "column": 35,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    },
+    {
+      "row": 113,
+      "column": 4,
+      "message": "Strategies without \"calc_on_every_tick = true\" only calculate on confirmed chart bars. In this case, \"barstate.islast\" may not initially return \"true\" on realtime bars, as the last bar is unconfirmed until it closes. If you need to check whether a bar is the latest before it closes, enable \"calc_on_every_tick\" in the \"strategy()\" function."
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 174,
+  "finalLines": 174,
+  "firstPassLatencyMs": 47206,
+  "totalLatencyMs": 47206,
+  "scriptPath": "scripts/claude/P25.pine"
+}

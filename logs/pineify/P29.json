@@ -1,0 +1,44 @@
+{
+  "tool": "pineify",
+  "displayName": "Pineify (Pro Coding Agent)",
+  "modelId": "pineify/pro-agent (glm-5.3-flash + v6-ref + grammar_check)",
+  "promptId": "P29",
+  "tier": "Tier 3: Production Systems",
+  "category": "Pattern Library & Log",
+  "title": "Multi-Pattern Candlestick Detector with HTF Trend & Last-5 Signal Log",
+  "timestamp": "2026-12-10T23:38:13.041Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 18,
+      "column": 1,
+      "message": "\"{text}\" is not a valid method keyword"
+    }
+  ],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 1,
+  "repairHistory": [
+    {
+      "round": 1,
+      "inputErrors": [
+        {
+          "row": 18,
+          "column": 1,
+          "message": "\"{text}\" is not a valid method keyword"
+        }
+      ],
+      "outputErrors": [],
+      "passed": true,
+      "latencyMs": 38874
+    }
+  ],
+  "firstPassLines": 154,
+  "finalLines": 158,
+  "firstPassLatencyMs": 29208,
+  "totalLatencyMs": 74499,
+  "scriptPath": "scripts/pineify/P29.pine",
+  "draft1ScriptPath": "scripts/pineify-draft1/P29.pine"
+}

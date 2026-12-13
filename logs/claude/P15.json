@@ -1,0 +1,23 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P15",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Polylines & Chart Points",
+  "title": "Polyline Quadratic Regression Channel with ATR Bands",
+  "timestamp": "2026-12-10T23:28:35.777Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 104,
+  "finalLines": 104,
+  "firstPassLatencyMs": 22528,
+  "totalLatencyMs": 22528,
+  "scriptPath": "scripts/claude/P15.pine"
+}

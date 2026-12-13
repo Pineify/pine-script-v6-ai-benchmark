@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P27",
+  "tier": "Tier 3: Production Systems",
+  "category": "Session Liquidity",
+  "title": "Asia / London / NY Killzone Range Boxes & Midpoint Tracker",
+  "timestamp": "2026-12-10T23:30:06.526Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 96,
+  "finalLines": 96,
+  "firstPassLatencyMs": 37380,
+  "totalLatencyMs": 37380,
+  "scriptPath": "scripts/chatgpt/P27.pine"
+}

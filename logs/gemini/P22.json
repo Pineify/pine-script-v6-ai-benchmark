@@ -1,0 +1,55 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P22",
+  "tier": "Tier 3: Production Systems",
+  "category": "Prop Firm Risk Guard",
+  "title": "Prop Firm Daily Loss & Trailing Drawdown Guard Strategy",
+  "timestamp": "2026-12-10T23:34:44.337Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 3,
+  "firstPassErrors": [
+    {
+      "row": 81,
+      "column": 150,
+      "message": "The \"{signature}\" function does not have an argument with the name \"{name}\""
+    },
+    {
+      "row": 109,
+      "column": 114,
+      "message": "The \"{signature}\" function does not have an argument with the name \"{name}\""
+    },
+    {
+      "row": 109,
+      "column": 126,
+      "message": "Undeclared identifier \"{identifier}\""
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 3,
+  "finalErrors": [
+    {
+      "row": 81,
+      "column": 150,
+      "message": "The \"{signature}\" function does not have an argument with the name \"{name}\""
+    },
+    {
+      "row": 109,
+      "column": 114,
+      "message": "The \"{signature}\" function does not have an argument with the name \"{name}\""
+    },
+    {
+      "row": 109,
+      "column": 126,
+      "message": "Undeclared identifier \"{identifier}\""
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 109,
+  "finalLines": 109,
+  "firstPassLatencyMs": 38867,
+  "totalLatencyMs": 38867,
+  "scriptPath": "scripts/gemini/P22.pine"
+}

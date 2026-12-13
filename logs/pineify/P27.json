@@ -1,0 +1,73 @@
+{
+  "tool": "pineify",
+  "displayName": "Pineify (Pro Coding Agent)",
+  "modelId": "pineify/pro-agent (glm-5.3-flash + v6-ref + grammar_check)",
+  "promptId": "P27",
+  "tier": "Tier 3: Production Systems",
+  "category": "Session Liquidity",
+  "title": "Asia / London / NY Killzone Range Boxes & Midpoint Tracker",
+  "timestamp": "2026-12-10T23:37:03.230Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 45,
+      "column": 5,
+      "message": "Return type of one of the \"if\" or \"switch\" blocks is not compatible with return type of other block(s) ({blocks})"
+    }
+  ],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 2,
+  "repairHistory": [
+    {
+      "round": 1,
+      "inputErrors": [
+        {
+          "row": 45,
+          "column": 5,
+          "message": "Return type of one of the \"if\" or \"switch\" blocks is not compatible with return type of other block(s) ({blocks})"
+        }
+      ],
+      "outputErrors": [
+        {
+          "row": 14,
+          "column": 61,
+          "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+        },
+        {
+          "row": 15,
+          "column": 62,
+          "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+        }
+      ],
+      "passed": false,
+      "latencyMs": 17809
+    },
+    {
+      "round": 2,
+      "inputErrors": [
+        {
+          "row": 14,
+          "column": 61,
+          "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+        },
+        {
+          "row": 15,
+          "column": 62,
+          "message": "The inputs with the `inline` argument \"{inline}\" might not align correctly in the \"Settings/Inputs\" tab. To ensure that inline inputs align consistently, specify a title for only the first input on each line, and use an empty title for all others."
+        }
+      ],
+      "outputErrors": [],
+      "passed": true,
+      "latencyMs": 13618
+    }
+  ],
+  "firstPassLines": 84,
+  "finalLines": 87,
+  "firstPassLatencyMs": 38055,
+  "totalLatencyMs": 75089,
+  "scriptPath": "scripts/pineify/P27.pine",
+  "draft1ScriptPath": "scripts/pineify-draft1/P27.pine"
+}

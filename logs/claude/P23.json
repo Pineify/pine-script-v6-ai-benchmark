@@ -1,0 +1,23 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P23",
+  "tier": "Tier 3: Production Systems",
+  "category": "Smart Money Concepts",
+  "title": "Fair Value Gap (FVG) + Liquidity Sweep Mitigation Strategy",
+  "timestamp": "2026-12-10T23:32:39.626Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 158,
+  "finalLines": 158,
+  "firstPassLatencyMs": 59913,
+  "totalLatencyMs": 59913,
+  "scriptPath": "scripts/claude/P23.pine"
+}

@@ -1,0 +1,23 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P28",
+  "tier": "Tier 3: Production Systems",
+  "category": "Pyramiding Systems",
+  "title": "Donchian Turtle Breakout Strategy with 4-Unit Pyramiding",
+  "timestamp": "2026-12-10T23:37:53.680Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 79,
+  "finalLines": 79,
+  "firstPassLatencyMs": 82510,
+  "totalLatencyMs": 82510,
+  "scriptPath": "scripts/gemini/P28.pine"
+}

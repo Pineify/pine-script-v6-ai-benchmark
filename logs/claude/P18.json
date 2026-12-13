@@ -1,0 +1,23 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P18",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Matrix API",
+  "title": "4x4 Rolling Return Correlation Matrix Heatmap",
+  "timestamp": "2026-12-10T23:30:41.228Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 124,
+  "finalLines": 124,
+  "firstPassLatencyMs": 102721,
+  "totalLatencyMs": 102721,
+  "scriptPath": "scripts/claude/P18.pine"
+}

@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P30",
+  "tier": "Tier 3: Production Systems",
+  "category": "Cross-Sectional Ranking",
+  "title": "8-Symbol Multi-Horizon Relative Strength Leaderboard",
+  "timestamp": "2026-12-10T23:30:43.474Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 91,
+  "finalLines": 91,
+  "firstPassLatencyMs": 25758,
+  "totalLatencyMs": 25758,
+  "scriptPath": "scripts/chatgpt/P30.pine"
+}

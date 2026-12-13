@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P08",
+  "tier": "Tier 1: Core",
+  "category": "Composite Indicator",
+  "title": "Weighted Multi-Oscillator Confluence Score (RSI + Stoch + CCI)",
+  "timestamp": "2026-12-10T23:25:41.327Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 39,
+  "finalLines": 39,
+  "firstPassLatencyMs": 10565,
+  "totalLatencyMs": 10565,
+  "scriptPath": "scripts/chatgpt/P08.pine"
+}

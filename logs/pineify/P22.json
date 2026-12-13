@@ -1,0 +1,44 @@
+{
+  "tool": "pineify",
+  "displayName": "Pineify (Pro Coding Agent)",
+  "modelId": "pineify/pro-agent (glm-5.3-flash + v6-ref + grammar_check)",
+  "promptId": "P22",
+  "tier": "Tier 3: Production Systems",
+  "category": "Prop Firm Risk Guard",
+  "title": "Prop Firm Daily Loss & Trailing Drawdown Guard Strategy",
+  "timestamp": "2026-12-10T23:33:47.212Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 102,
+      "column": 16,
+      "message": "Strategies without \"calc_on_every_tick = true\" only calculate on confirmed chart bars. In this case, \"barstate.islast\" may not initially return \"true\" on realtime bars, as the last bar is unconfirmed until it closes. If you need to check whether a bar is the latest before it closes, enable \"calc_on_every_tick\" in the \"strategy()\" function."
+    }
+  ],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 1,
+  "repairHistory": [
+    {
+      "round": 1,
+      "inputErrors": [
+        {
+          "row": 102,
+          "column": 16,
+          "message": "Strategies without \"calc_on_every_tick = true\" only calculate on confirmed chart bars. In this case, \"barstate.islast\" may not initially return \"true\" on realtime bars, as the last bar is unconfirmed until it closes. If you need to check whether a bar is the latest before it closes, enable \"calc_on_every_tick\" in the \"strategy()\" function."
+        }
+      ],
+      "outputErrors": [],
+      "passed": true,
+      "latencyMs": 27930
+    }
+  ],
+  "firstPassLines": 123,
+  "finalLines": 127,
+  "firstPassLatencyMs": 23373,
+  "totalLatencyMs": 62438,
+  "scriptPath": "scripts/pineify/P22.pine",
+  "draft1ScriptPath": "scripts/pineify-draft1/P22.pine"
+}

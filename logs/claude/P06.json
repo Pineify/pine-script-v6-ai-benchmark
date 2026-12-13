@@ -1,0 +1,23 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P06",
+  "tier": "Tier 1: Core",
+  "category": "Intraday Session",
+  "title": "NY Opening Range Breakout (ORB) Strategy",
+  "timestamp": "2026-12-10T23:26:02.571Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 96,
+  "finalLines": 96,
+  "firstPassLatencyMs": 34694,
+  "totalLatencyMs": 34694,
+  "scriptPath": "scripts/claude/P06.pine"
+}

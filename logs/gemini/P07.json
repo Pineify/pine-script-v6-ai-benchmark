@@ -1,0 +1,45 @@
+{
+  "tool": "gemini",
+  "displayName": "Gemini (Gemini 3.1 Pro)",
+  "modelId": "google/gemini-3.1-pro-preview",
+  "promptId": "P07",
+  "tier": "Tier 1: Core",
+  "category": "Multi-Stage Exits",
+  "title": "MACD + EMA 200 Pullback Strategy with Partial TP & Breakeven",
+  "timestamp": "2026-12-10T23:29:13.107Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 2,
+  "firstPassErrors": [
+    {
+      "row": 10,
+      "column": 31,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    },
+    {
+      "row": 11,
+      "column": 32,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 2,
+  "finalErrors": [
+    {
+      "row": 10,
+      "column": 31,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    },
+    {
+      "row": 11,
+      "column": 32,
+      "message": "The \"{functionName}()\" call inside the conditional expression might not execute on every bar, which can cause inconsistent calculations because the function depends on historical results. For consistency, assign the call's result to a global variable and use that variable in the expression instead."
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 80,
+  "finalLines": 80,
+  "firstPassLatencyMs": 178280,
+  "totalLatencyMs": 178280,
+  "scriptPath": "scripts/gemini/P07.pine"
+}

@@ -1,0 +1,23 @@
+{
+  "tool": "chatgpt",
+  "displayName": "ChatGPT (GPT-6.2 Sol)",
+  "modelId": "openai/gpt-6.2-sol",
+  "promptId": "P17",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Evaluation Consistency",
+  "title": "Toggleable Multi-Filter Strategy with Strict Stateful Function Hoisting",
+  "timestamp": "2026-12-10T23:27:41.163Z",
+  "firstPassCompile": true,
+  "firstPassErrorCount": 0,
+  "firstPassErrors": [],
+  "finalPassCompile": true,
+  "finalErrorCount": 0,
+  "finalErrors": [],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 107,
+  "finalLines": 107,
+  "firstPassLatencyMs": 38441,
+  "totalLatencyMs": 38441,
+  "scriptPath": "scripts/chatgpt/P17.pine"
+}

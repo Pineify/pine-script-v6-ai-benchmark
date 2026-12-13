@@ -1,0 +1,35 @@
+{
+  "tool": "claude",
+  "displayName": "Claude (Claude Sonnet 5.5)",
+  "modelId": "anthropic/claude-sonnet-5.5",
+  "promptId": "P20",
+  "tier": "Tier 2: Pine v6 Semantics",
+  "category": "Intrabar Lower-TF Data",
+  "title": "Intrabar Volume Delta & Cumulative Delta via request.security_lower_tf",
+  "timestamp": "2026-12-10T23:30:56.836Z",
+  "firstPassCompile": false,
+  "firstPassErrorCount": 1,
+  "firstPassErrors": [
+    {
+      "row": 58,
+      "column": 21,
+      "message": "Undeclared identifier \"{identifier}\""
+    }
+  ],
+  "finalPassCompile": false,
+  "finalErrorCount": 1,
+  "finalErrors": [
+    {
+      "row": 58,
+      "column": 21,
+      "message": "Undeclared identifier \"{identifier}\""
+    }
+  ],
+  "fixRounds": 0,
+  "repairHistory": [],
+  "firstPassLines": 79,
+  "finalLines": 79,
+  "firstPassLatencyMs": 23775,
+  "totalLatencyMs": 23775,
+  "scriptPath": "scripts/claude/P20.pine"
+}
