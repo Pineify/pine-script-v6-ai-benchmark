@@ -4,6 +4,7 @@ Reproducible 30-task, 120-run TradingView Pine Script v6 compile benchmark compa
 
 Every generated script in this repository was verified against TradingView's live Pine Script v6 compiler on **December 11, 2026** with zero runner timeouts, zero output truncations, and zero unverified runs.
 
+- **Video Walkthrough (YouTube, 5m 41s)**: [2026 Pine Script v6 AI Benchmark: ChatGPT vs Claude vs Gemini vs Pineify](https://youtu.be/7_koi7xRg5E)
 - **Full Interactive Benchmark Report & Analysis**: [Best AI for Pine Script in 2026: 30-Task v6 Compile Benchmark](https://pineify.app/resources/blog/best-ai-for-pine-script-an-in-depth-guide-to-the-top-tools)
 - **Downloadable Datasets**: [`prompts.json`](./prompts.json) | [`results/benchmark-results-2026-12-11.csv`](./results/benchmark-results-2026-12-11.csv) | [`results/benchmark-results-2026-12-11.json`](./results/benchmark-results-2026-12-11.json)
 - **All 150 Raw `.pine` Files**: [`scripts/pineify/`](./scripts/pineify/) (30 final) | [`scripts/pineify-draft1/`](./scripts/pineify-draft1/) (30 pre-repair Draft #1) | [`scripts/chatgpt/`](./scripts/chatgpt/) (30) | [`scripts/claude/`](./scripts/claude/) (30) | [`scripts/gemini/`](./scripts/gemini/) (30)
